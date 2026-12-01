@@ -1,0 +1,557 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dionna Robinson | Where Goddesses Rise and Gods Bow</title>
+
+  <meta name="description" content="Enter the dark, mythic worlds of independent author Dionna Robinson. Discover Crowned in Ash, The Hunted Moon, and stories where goddesses rise and gods bow.">
+
+  <meta name="theme-color" content="#09080d">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --background: #09080d;
+      --surface: #121019;
+      --surface-light: #1b1723;
+      --gold: #c9a66b;
+      --ember: #a83b45;
+      --text: #eee8e1;
+      --muted: #aaa0ae;
+      --border: rgba(201, 166, 107, 0.22);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--background);
+      color: var(--text);
+      font-family: "Montserrat", sans-serif;
+      line-height: 1.8;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .announcement {
+      padding: 10px 20px;
+      text-align: center;
+      background: #17111a;
+      color: var(--gold);
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(9, 8, 13, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      max-width: 1150px;
+      margin: auto;
+      padding: 18px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.55rem;
+      letter-spacing: 0.05em;
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      min-height: 78vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 100px 24px;
+      background:
+        radial-gradient(ellipse at 50% 35%,
+          rgba(105, 35, 62, 0.25), transparent 55%),
+        linear-gradient(180deg, #100b14, #09080d);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-content {
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 0.72rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    h1, h2, h3 {
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 500;
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(3.2rem, 8vw, 6.8rem);
+      letter-spacing: 0.025em;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .tagline {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(1.3rem, 3vw, 2rem);
+      font-style: italic;
+      color: #d8cbd6;
+      margin-bottom: 30px;
+    }
+
+    .hero-description {
+      max-width: 620px;
+      margin: 0 auto 38px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 28px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-size: 0.75rem;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      transition: 0.3s ease;
+    }
+
+    .button:hover {
+      background: var(--gold);
+      color: var(--background);
+    }
+
+    section {
+      padding: 95px 24px;
+    }
+
+    .section-inner {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 55px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      margin-bottom: 15px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .books {
+      background: var(--surface);
+    }
+
+    .book-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .book-card {
+      padding: 38px;
+      background: var(--surface-light);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .book-symbol {
+      width: 100%;
+      min-height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(circle, rgba(168, 59, 69, 0.22), transparent 65%),
+        #0d0a11;
+      border: 1px solid rgba(201, 166, 107, 0.12);
+      margin-bottom: 30px;
+      color: var(--gold);
+      font-family: "Cormorant Garamond", serif;
+      font-size: 3.5rem;
+    }
+
+    .book-card h3 {
+      font-size: 2.3rem;
+      margin-bottom: 8px;
+    }
+
+    .series {
+      color: var(--gold);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .book-card p {
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .book-card .button {
+      margin-top: auto;
+    }
+
+    .about {
+      background:
+        radial-gradient(ellipse at 15% 50%,
+          rgba(70, 37, 75, 0.15), transparent 55%);
+    }
+
+    .about-content {
+      max-width: 760px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .about-content h2 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      margin-bottom: 25px;
+    }
+
+    .about-content p {
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .quote {
+      padding: 75px 24px;
+      text-align: center;
+      background: #100c13;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .quote p {
+      max-width: 800px;
+      margin: auto;
+      color: var(--gold);
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(1.8rem, 4vw, 3.2rem);
+      font-style: italic;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      margin-bottom: 20px;
+    }
+
+    .contact p {
+      color: var(--muted);
+      margin-bottom: 30px;
+    }
+
+    .socials {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .socials a {
+      color: var(--gold);
+    }
+
+    .socials a:hover {
+      color: var(--text);
+    }
+
+    footer {
+      padding: 28px 20px;
+      text-align: center;
+      background: #060509;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.72rem;
+    }
+
+    footer .footer-name {
+      color: var(--gold);
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.2rem;
+      margin-bottom: 5px;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        flex-direction: column;
+        padding: 18px;
+      }
+
+      .nav-links {
+        justify-content: center;
+        gap: 16px;
+      }
+
+      .hero {
+        min-height: 65vh;
+        padding: 75px 22px;
+      }
+
+      section {
+        padding: 70px 20px;
+      }
+
+      .book-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .book-card {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="announcement">
+    Independent Author · Dark Romantasy · Myth & Magic
+  </div>
+
+  <header>
+    <nav>
+      <a class="brand" href="#home">Dionna Robinson</a>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#books">Books</a>
+        <a href="#about">About</a>
+        <a href="#contact">Connect</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Enter the worlds beyond the veil</p>
+
+        <h1>Dionna <span>Robinson</span></h1>
+
+        <p class="tagline">
+          Where goddesses rise and gods bow.
+        </p>
+
+        <p class="hero-description">
+          Author of dark, myth-inspired fantasy where ancient powers awaken,
+          devotion burns fiercely, and the women written off by the world
+          become the ones who change it.
+        </p>
+
+        <a class="button" href="#books">Explore the Books</a>
+      </div>
+    </section>
+
+    <section class="books" id="books">
+      <div class="section-inner">
+
+        <div class="section-heading">
+          <p class="eyebrow">Stories born of shadow and fire</p>
+          <h2>The Books</h2>
+          <p>
+            Step into worlds of mythology, dangerous magic, dark devotion,
+            and heroines who refuse to remain in the ashes.
+          </p>
+        </div>
+
+        <div class="book-grid">
+
+          <article class="book-card">
+            <div class="book-symbol" aria-hidden="true">
+              ✦
+            </div>
+
+            <h3>Crowned in Ash</h3>
+
+            <p class="series">
+              The Goddess of Embers · Book One
+            </p>
+
+            <p>
+              A myth-inspired journey through grief, transformation,
+              memory, and the fierce devotion that survives even death.
+              When the ashes settle, a goddess may be waiting beneath them.
+            </p>
+
+            <a class="button" href="#contact">
+              Discover the Book
+            </a>
+          </article>
+
+          <article class="book-card">
+            <div class="book-symbol" aria-hidden="true">
+              ☾
+            </div>
+
+            <h3>The Hunted Moon</h3>
+
+            <p class="series">
+              The Moonfire Chronicles · Book One
+            </p>
+
+            <p>
+              A dark fae fantasy of ancient bloodlines, dangerous
+              secrets, and a world where the moon remembers what
+              the kingdoms have tried to bury.
+            </p>
+
+            <a class="button"
+               href="https://www.amazon.com/dp/B0H23DMJM7"
+               target="_blank"
+               rel="noopener noreferrer">
+              Find the Book
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-inner">
+        <div class="about-content">
+
+          <p class="eyebrow">Behind the stories</p>
+
+          <h2>Meet the Author</h2>
+
+          <p>
+            Dionna Robinson is an independent author and storyteller
+            drawn to mythology, dark fantasy, complicated devotion,
+            and the beautiful things that emerge from broken places.
+          </p>
+
+          <p>
+            Her stories explore grief, power, transformation,
+            found family, and the quiet rebellion of becoming
+            something the world never expected.
+          </p>
+
+          <p>
+            She writes for the readers who find comfort in the shadows,
+            wonder in the impossible, and strength in the characters
+            who rise after everything has tried to destroy them.
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="quote">
+      <p>
+        “Some crowns are forged in gold.
+        Others are born in the ashes.”
+      </p>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-inner">
+
+        <p class="eyebrow">Stay in the orbit</p>
+
+        <h2>Follow the Story</h2>
+
+        <p>
+          New books, behind-the-scenes writing, and glimpses
+          into the worlds still taking shape.
+        </p>
+
+        <div class="socials">
+          <a href="https://www.tiktok.com/@dionnarobinsonwrites"
+             target="_blank"
+             rel="noopener noreferrer">
+            TikTok
+          </a>
+
+          <a href="https://www.instagram.com/atomicdionna/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Instagram
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="footer-name">Dionna Robinson</p>
+    <p>Where goddesses rise and gods bow.</p>
+    <p>© 2026 Dionna Robinson · All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
