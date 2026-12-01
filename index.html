@@ -7,13 +7,12 @@
 
   <title>Dionna Robinson | Where Goddesses Rise and Gods Bow</title>
 
-  <meta name="description" content="Enter the dark, mythic worlds of independent author Dionna Robinson. Discover Crowned in Ash, The Hunted Moon, and stories where goddesses rise and gods bow.">
+  <meta name="description" content="Discover the dark romantasy worlds of independent author Dionna Robinson. Explore the Goddess of Embers, Moonfire Chronicles, and stories where goddesses rise and gods bow.">
 
   <meta name="theme-color" content="#09080d">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 
   <style>
@@ -203,55 +202,68 @@
 
     .book-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 28px;
     }
 
     .book-card {
-      padding: 38px;
+      padding: 28px;
       background: var(--surface-light);
       border: 1px solid var(--border);
       display: flex;
       flex-direction: column;
-      align-items: flex-start;
+      align-items: stretch;
+      transition: transform 0.3s ease, border-color 0.3s ease;
     }
 
-    .book-symbol {
+    .book-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+    }
+
+    .book-cover {
       width: 100%;
-      min-height: 220px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background:
-        radial-gradient(circle, rgba(168, 59, 69, 0.22), transparent 65%),
-        #0d0a11;
-      border: 1px solid rgba(201, 166, 107, 0.12);
-      margin-bottom: 30px;
-      color: var(--gold);
-      font-family: "Cormorant Garamond", serif;
-      font-size: 3.5rem;
+      aspect-ratio: 2 / 3;
+      object-fit: contain;
+      background: #0d0a11;
+      margin-bottom: 28px;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
     }
 
     .book-card h3 {
-      font-size: 2.3rem;
+      font-size: 2rem;
       margin-bottom: 8px;
     }
 
     .series {
       color: var(--gold);
-      font-size: 0.72rem;
-      letter-spacing: 0.12em;
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       margin-bottom: 18px;
     }
 
-    .book-card p {
+    .book-card p.description {
       color: var(--muted);
       margin-bottom: 24px;
+      flex-grow: 1;
     }
 
     .book-card .button {
+      text-align: center;
       margin-top: auto;
+    }
+
+    .preorder-label {
+      display: inline-block;
+      color: #f0c6ce;
+      border: 1px solid rgba(168, 59, 69, 0.65);
+      padding: 5px 10px;
+      font-size: 0.65rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      align-self: flex-start;
     }
 
     .about {
@@ -342,7 +354,13 @@
       margin-bottom: 5px;
     }
 
-    @media (max-width: 700px) {
+    @media (max-width: 900px) {
+      .book-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 620px) {
       nav {
         flex-direction: column;
         padding: 18px;
@@ -368,6 +386,10 @@
 
       .book-card {
         padding: 25px;
+      }
+
+      .book-cover {
+        max-height: 520px;
       }
     }
   </style>
@@ -420,6 +442,7 @@
         <div class="section-heading">
           <p class="eyebrow">Stories born of shadow and fire</p>
           <h2>The Books</h2>
+
           <p>
             Step into worlds of mythology, dangerous magic, dark devotion,
             and heroines who refuse to remain in the ashes.
@@ -428,10 +451,15 @@
 
         <div class="book-grid">
 
+          <!-- CROWNED IN ASH -->
           <article class="book-card">
-            <div class="book-symbol" aria-hidden="true">
-              ✦
-            </div>
+
+            <img
+              class="book-cover"
+              src="Crowned%20in%20Ash_%20Goddess%20of%20Embers.jpg"
+              alt="Crowned in Ash: Goddess of Embers by Dionna Robinson"
+              loading="lazy"
+            >
 
             <h3>Crowned in Ash</h3>
 
@@ -439,24 +467,67 @@
               The Goddess of Embers · Book One
             </p>
 
-            <p>
+            <p class="description">
               A myth-inspired journey through grief, transformation,
               memory, and the fierce devotion that survives even death.
               When the ashes settle, a goddess may be waiting beneath them.
             </p>
 
-           <a class="button"
-   href="https://www.amazon.com/dp/B0GP8M9ZT2"
-   target="_blank"
-   rel="noopener noreferrer">
-  Buy on Amazon
-</a>
+            <a
+              class="button"
+              href="https://www.amazon.com/dp/B0GP8M9ZT2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Buy on Amazon
+            </a>
+
           </article>
 
+          <!-- CROWNED IN EMBERS: PREORDER -->
           <article class="book-card">
-            <div class="book-symbol" aria-hidden="true">
-              ☾
-            </div>
+
+            <img
+              class="book-cover"
+              src="Crowned%20in%20Embers_%20Persephone%E2%80%99s%20Rise.png"
+              alt="Crowned in Embers: Persephone’s Rise by Dionna Robinson"
+              loading="lazy"
+            >
+
+            <span class="preorder-label">Available for Preorder</span>
+
+            <h3>Crowned in Embers</h3>
+
+            <p class="series">
+              The Goddess of Embers · Book Two
+            </p>
+
+            <p class="description">
+              The next chapter in the Goddess of Embers series.
+              Persephone’s rise begins where the first crown was forged—
+              in the fire, the shadows, and the choices that change everything.
+            </p>
+
+            <a
+              class="button"
+              href="https://www.amazon.com/dp/B0HQG6DCDR"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Preorder on Amazon
+            </a>
+
+          </article>
+
+          <!-- THE HUNTED MOON -->
+          <article class="book-card">
+
+            <img
+              class="book-cover"
+              src="The%20Hunted%20Moon.jpg"
+              alt="The Hunted Moon by Dionna Robinson"
+              loading="lazy"
+            >
 
             <h3>The Hunted Moon</h3>
 
@@ -464,18 +535,21 @@
               The Moonfire Chronicles · Book One
             </p>
 
-            <p>
+            <p class="description">
               A dark fae fantasy of ancient bloodlines, dangerous
               secrets, and a world where the moon remembers what
               the kingdoms have tried to bury.
             </p>
 
-            <a class="button"
-               href="https://www.amazon.com/dp/B0H23DMJM7"
-               target="_blank"
-               rel="noopener noreferrer">
+            <a
+              class="button"
+              href="https://www.amazon.com/dp/B0H23DMJM7"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Find the Book
             </a>
+
           </article>
 
         </div>
@@ -532,19 +606,24 @@
         </p>
 
         <div class="socials">
-          <a href="https://www.tiktok.com/@dionnarobinsonwrites"
-             target="_blank"
-             rel="noopener noreferrer">
+
+          <a
+            href="https://www.tiktok.com/@dionnarobinsonwrites"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             TikTok
           </a>
 
-          <a href="https://www.instagram.com/atomicdionna/"
-             target="_blank"
-             rel="noopener noreferrer">
+          <a
+            href="https://www.instagram.com/atomicdionna/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Instagram
           </a>
-        </div>
 
+        </div>
       </div>
     </section>
 
