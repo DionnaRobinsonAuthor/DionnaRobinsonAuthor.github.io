@@ -385,6 +385,17 @@
       margin-bottom: 5px;
     }
 
+    .hero-actions { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; }
+    .hero-actions .button.secondary { margin-top:0; }
+    .worlds { background:#0c0a10; border-top:1px solid var(--border); }
+    .world-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+    .world-card { padding:clamp(24px,4vw,42px); min-height:300px; display:flex; flex-direction:column; align-items:flex-start; border:1px solid var(--border); background:linear-gradient(145deg,#19131d,#100d14); }
+    .world-card h3 { font-size:clamp(2rem,4vw,3rem); margin:8px 0 14px; }
+    .world-card p:not(.world-label) { color:var(--muted); margin-bottom:25px; flex-grow:1; }
+    .world-label { color:var(--gold); font-size:.68rem; letter-spacing:.15em; text-transform:uppercase; }
+    .ember-world { box-shadow:inset 0 3px 0 rgba(168,59,69,.55); }
+    .moon-world { box-shadow:inset 0 3px 0 rgba(123,142,176,.45); }
+    .world-card .button { margin-top:auto; }
     @media (max-width: 900px) {
       .book-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
     }
@@ -394,6 +405,8 @@
       .hero { min-height: 65vh; padding: 75px 22px; }
       section { padding: 70px 20px; }
       .book-grid { grid-template-columns: 1fr; }
+      .world-grid { grid-template-columns:1fr; }
+      .world-card { min-height:260px; }
       .book-card { padding: 25px; }
       .book-cover { max-height: 520px; }
       .newsletter-frame { padding: 12px; }
@@ -433,7 +446,10 @@
           devotion burns fiercely, and the women written off by the world
           become the ones who change it.
         </p>
-        <a class="button" href="#books">Explore the Books</a>
+        <div class="hero-actions">
+          <a class="button" href="#books">Explore the Books</a>
+          <a class="button secondary" href="#worlds">Enter My Worlds</a>
+        </div>
       </div>
     </section>
 
@@ -506,6 +522,30 @@
               target="_blank" rel="noopener noreferrer">Barnes &amp; Noble</a>
             <a class="button secondary" href="books/the-hunted-moon.html">Book Details</a>
             <a class="button secondary" href="series/moonfire-chronicles.html">Explore the Series World</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="worlds" id="worlds">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Beyond the bookshelf</p>
+          <h2>Two Worlds. Countless Stories.</h2>
+          <p>Meet the worlds behind the books through spoiler-free introductions, characters, places, and lore.</p>
+        </div>
+        <div class="world-grid">
+          <article class="world-card ember-world">
+            <p class="world-label">Myth · Fire · Divine Legacy</p>
+            <h3>The Goddess of Embers</h3>
+            <p>A mythic world of gods, goddesses, memory, devotion, and crowns forged in the aftermath of loss.</p>
+            <a class="button" href="series/goddess-of-embers.html">Enter the Myth</a>
+          </article>
+          <article class="world-card moon-world">
+            <p class="world-label">Fae · Folklore · Moonlit Secrets</p>
+            <h3>The Moonfire Chronicles</h3>
+            <p>An ancient-feeling archive of fae realms, hidden histories, strange creatures, and a moon that keeps its secrets.</p>
+            <a class="button" href="series/moonfire-chronicles.html">Open the Archive</a>
           </article>
         </div>
       </div>
