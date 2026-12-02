@@ -27,3 +27,33 @@ img{max-width:100%}
  .nav-links a,nav .navlink{font-size:.65rem!important}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+
+/* Final shared refinements: calm hierarchy, readable content, and consistent page rhythm */
+:root{
+  --site-gold-soft:#dfc18b;
+  --site-glow:rgba(168,59,69,.12);
+}
+body{
+  background-color:var(--site-ink);
+  overflow-wrap:break-word;
+}
+main{min-width:0}
+h1,h2,h3{letter-spacing:.012em}
+p,li{line-height:1.8}
+a:not(.button):not(.btn):not(.brand):not(.site-name):not(.navlink):not(.back):not(.socials a){
+  text-underline-offset:3px;
+}
+.brand:hover,.site-name:hover{color:var(--site-gold-soft)!important}
+.button,.btn{
+  padding-inline:clamp(18px,3vw,28px);
+  font-weight:500;
+  letter-spacing:.105em;
+}
+.button.secondary{border-color:rgba(201,166,107,.42)}
+.button.secondary:hover{border-color:var(--site-gold);background:var(--site-gold);color:var(--site-ink)}
+section{scroll-margin-top:95px}
+::selection{background:rgba(168,59,69,.55);color:#fff}
+@media(max-width:760px){
+  section{scroll-margin-top:20px}
+}
