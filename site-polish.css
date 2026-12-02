@@ -1,0 +1,29 @@
+/* Dionna Robinson Author Website — shared polish layer */
+:root{
+  --site-ink:#09080d;--site-panel:#15111c;--site-gold:#c9a66b;--site-red:#a83b45;
+  --site-copy:#eee8e1;--site-muted:#b4aab7;--site-rule:rgba(201,166,107,.25);
+}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{font-family:"Montserrat",Arial,sans-serif;color:var(--site-copy);-webkit-font-smoothing:antialiased}
+h1,h2,h3,.brand,.footer-name,footer strong{font-family:"Cormorant Garamond",Georgia,serif}
+a{transition:color .2s ease,border-color .2s ease,background .2s ease}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--site-gold);outline-offset:4px}
+header{position:sticky;top:0;z-index:30;background:rgba(9,8,13,.94)!important;backdrop-filter:blur(14px);border-bottom:1px solid var(--site-rule)!important}
+header nav{width:min(1120px,92%);margin-inline:auto;min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand,.site-name{font-family:"Cormorant Garamond",Georgia,serif!important;font-size:1.55rem!important;letter-spacing:.035em!important;color:var(--site-gold)!important;text-transform:none!important}
+.nav-links{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,24px);flex-wrap:wrap}
+.nav-links a,nav .navlink{font-size:.7rem!important;letter-spacing:.11em!important;text-transform:uppercase;color:var(--site-muted)!important;margin:0!important}
+.nav-links a:hover,nav .navlink:hover{color:var(--site-gold)!important}
+footer{border-top:1px solid var(--site-rule)!important;background:linear-gradient(180deg,transparent,rgba(20,15,24,.65));padding:30px 20px!important;color:var(--site-muted)!important;font-family:"Montserrat",Arial,sans-serif!important;font-size:.78rem!important;line-height:1.8}
+footer strong,.footer-name{display:block;color:var(--site-gold)!important;font-size:1.45rem!important;letter-spacing:.03em}
+footer p{margin:.25rem 0}
+.button,.btn{border-radius:2px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.button:hover,.btn:hover{transform:translateY(-1px)}
+img{max-width:100%}
+@media(max-width:760px){
+ header{position:relative}
+ header nav{flex-direction:column;justify-content:center;padding:14px 0;gap:10px}
+ .nav-links{gap:9px 15px}
+ .nav-links a,nav .navlink{font-size:.65rem!important}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
